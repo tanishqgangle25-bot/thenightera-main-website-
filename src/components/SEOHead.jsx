@@ -2,7 +2,7 @@ import { Helmet } from 'react-helmet-async'
 import { SITE_URL } from '../lib/siteStructuredData'
 
 const SITE_NAME = 'thenightera'
-const DEFAULT_OG_IMAGE = `${SITE_URL}/hero.jpg`
+const DEFAULT_OG_IMAGE = `${SITE_URL}/logo-era.png`
 
 /**
  * Global SEO Head component for thenightera.
@@ -62,10 +62,10 @@ export default function SEOHead({
       {!noIndex && <meta property="og:url" content={canonical} />}
       <meta property="og:image" content={ogImage} />
       <meta property="og:image:secure_url" content={ogImage} />
-      <meta property="og:image:width" content="1376" />
-      <meta property="og:image:height" content="768" />
+      <meta property="og:image:width" content="2172" />
+      <meta property="og:image:height" content="724" />
       <meta property="og:image:alt" content={fullTitle} />
-      <meta property="og:image:type" content="image/jpeg" />
+      <meta property="og:image:type" content="image/png" />
 
       {/* ── Twitter / X Card ── */}
       <meta name="twitter:card" content="summary_large_image" />

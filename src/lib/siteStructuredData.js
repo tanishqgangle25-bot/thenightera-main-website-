@@ -14,7 +14,7 @@ export const ORGANIZATION_SCHEMA = {
     width: 2172,
     height: 724,
   },
-  image: `${SITE_URL}/hero.jpg`,
+  image: `${SITE_URL}/logo-era.png`,
   description: 'thenightera is a global design studio for brand identity, social media, web development, and public relations.',
   foundingDate: '2024',
   founder: {

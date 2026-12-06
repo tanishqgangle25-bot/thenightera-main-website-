@@ -284,10 +284,10 @@ function CountUp({ end, suffix = '', duration = 2 }) {
 
 function StatsSection() {
   const stats = [
-    { num: 53, suffix: 'K+', label: 'Followers grown', sub: 'across client accounts' },
-    { num: 12, suffix: 'M+', label: 'Organic impressions', sub: 'generated for brands' },
-    { num: 14, suffix: '+', label: 'Industries served', sub: 'worldwide' },
-    { num: 96, suffix: '%', label: 'Client retention', sub: 'long-term partnerships' },
+    { num: 1, suffix: 'M+', label: 'Total views', sub: 'on a single page' },
+    { num: 3, suffix: '', label: 'Websites built', sub: 'live on the web' },
+    { num: 40, suffix: '+', label: 'Video edits delivered', sub: 'reels, real estate, cafes, fashion' },
+    { num: 1, suffix: '', label: 'AI product shipped', sub: 'CALMA, review intelligence' },
   ]
 
   return (

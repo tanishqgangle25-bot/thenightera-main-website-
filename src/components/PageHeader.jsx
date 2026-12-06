@@ -63,7 +63,7 @@ export default function PageHeader({ label, title, sub }) {
           {lines.map((line, li) => (
             <span key={li} style={{ display: 'block', overflow: 'hidden', paddingBottom: '0.08em' }}>
               {line.split(' ').map((word, wi) => (
-                <span key={wi} style={{ whiteSpace: 'pre' }}>
+                <span key={wi} style={{ whiteSpace: 'pre-wrap' }}>
                   <span className="ph-word" style={{ display: 'inline-block', willChange: 'transform' }}>{word}</span>{wi < line.split(' ').length - 1 ? ' ' : ''}
                 </span>
               ))}

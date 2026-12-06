@@ -31,7 +31,7 @@ export default function Pricing() {
         sub="Thoughtful creative. Consistent momentum. A partnership shaped around your ambition."
       />
 
-      <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '4rem 2.5rem 8rem' }}>
+      <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '3rem clamp(1.25rem, 5vw, 2.5rem) 6rem' }}>
         <FadeUp>
           <section style={{ padding: 'clamp(2rem, 5vw, 4rem)', borderRadius: '24px', background: '#1d1d1f', color: '#fff', textAlign: 'center' }}>
             <p style={{ fontSize: '0.68rem', letterSpacing: '0.18em', textTransform: 'uppercase', color: '#c7bca1', fontWeight: 700 }}>Connect with us</p>
@@ -43,7 +43,7 @@ export default function Pricing() {
             </p>
             <a
               href={`mailto:${EMAIL}?subject=${encodeURIComponent('Start my thenightera subscription')}`}
-              style={{ display: 'inline-block', marginTop: '1.75rem', padding: '0.95rem 2.2rem', borderRadius: '999px', background: '#fff', color: '#1d1d1f', fontSize: '0.95rem', fontWeight: 600, textDecoration: 'none' }}
+              style={{ display: 'inline-block', boxSizing: 'border-box', maxWidth: '100%', overflowWrap: 'anywhere', marginTop: '1.75rem', padding: '0.95rem 1.4rem', borderRadius: '999px', background: '#fff', color: '#1d1d1f', fontSize: '0.95rem', fontWeight: 600, textDecoration: 'none' }}
             >
               Email us at {EMAIL}
             </a>

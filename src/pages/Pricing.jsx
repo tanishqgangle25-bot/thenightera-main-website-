@@ -2,7 +2,7 @@ import { motion } from 'framer-motion'
 import PageHeader from '../components/PageHeader'
 import SEOHead from '../components/SEOHead'
 
-const EMAIL = 'hello@thenightera.tech'
+const EMAIL = 'officialnightera@gmail.com'
 
 function FadeUp({ children, delay = 0, y = 40 }) {
   return (
@@ -69,7 +69,7 @@ export default function Pricing() {
               <div>
                 <h3 style={{ fontSize: '1.05rem', fontWeight: 600, color: '#1d1d1f' }}>How much does a custom website cost?</h3>
                 <p style={{ marginTop: '0.5rem', fontSize: '0.95rem', color: '#6e6e73', lineHeight: 1.6 }}>
-                  Our Web Development and landing page services start at ₹45,000+. We build custom, fast, and SEO-optimized web experiences using React and Next.js, tailored specifically for brands looking to establish a strong digital presence worldwide.
+                  The cost depends on the scope: pages, features and integrations. Email us what you are building and we will send a clear quote. We build custom, fast, and SEO-optimized web experiences using React and Next.js, tailored specifically for brands looking to establish a strong digital presence worldwide.
                 </p>
               </div>
             </div>

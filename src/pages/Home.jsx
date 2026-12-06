@@ -1,4 +1,4 @@
-import { useRef, useEffect, useState } from 'react'
+import { useRef, useEffect } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import { motion, useMotionValue, useSpring, useTransform, useScroll } from 'framer-motion'
 import gsap from 'gsap'
@@ -247,69 +247,6 @@ function VaultArchGallery() {
             )
           })}
         </motion.div>
-      </div>
-    </section>
-  )
-}
-
-/* ═══════════════════════════════════════════
-   5. STATS — Animated counters on scroll
-   ═══════════════════════════════════════════ */
-function CountUp({ end, suffix = '', duration = 2 }) {
-  const [count, setCount] = useState(0)
-  const ref = useRef(null)
-  const started = useRef(false)
-
-  useEffect(() => {
-    const el = ref.current
-    const obs = new IntersectionObserver(([entry]) => {
-      if (entry.isIntersecting && !started.current) {
-        started.current = true
-        let start = 0
-        const step = end / (duration * 60)
-        const tick = () => {
-          start = Math.min(start + step, end)
-          setCount(Math.floor(start))
-          if (start < end) requestAnimationFrame(tick)
-        }
-        tick()
-      }
-    }, { threshold: 0.5 })
-    obs.observe(el)
-    return () => obs.disconnect()
-  }, [end, duration])
-
-  return <span ref={ref}>{count}{suffix}</span>
-}
-
-function StatsSection() {
-  const stats = [
-    { num: 1, suffix: 'M+', label: 'Total views', sub: 'on a single page' },
-    { num: 3, suffix: '', label: 'Websites built', sub: 'live on the web' },
-    { num: 40, suffix: '+', label: 'Video edits delivered', sub: 'reels, real estate, cafes, fashion' },
-    { num: 1, suffix: '', label: 'AI product shipped', sub: 'CALMA, review intelligence' },
-  ]
-
-  return (
-    <section className="bg-white py-20 md:py-40 border-t border-[#E5E5EA]">
-      <div className="container">
-        <FadeUp>
-          <p style={{ fontSize: '0.65rem', letterSpacing: '0.2em', textTransform: 'uppercase', color: '#A39670', fontWeight: 500, textAlign: 'center', marginBottom: '5rem' }}>The scale</p>
-        </FadeUp>
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-0 border-t border-l border-[#E5E5EA]">
-          {stats.map((s, i) => (
-            <motion.div key={s.label}
-              initial={{ opacity: 0 }} whileInView={{ opacity: 1 }}
-              viewport={{ once: true }} transition={{ delay: i * 0.1, duration: 0.6 }}
-              style={{ borderRight: '1px solid #E5E5EA', borderBottom: '1px solid #E5E5EA', padding: '2rem 1.5rem' }}>
-              <div style={{ fontSize: 'clamp(2.2rem, 5vw, 4.5rem)', fontWeight: 900, letterSpacing: '-0.05em', color: '#1d1d1f', lineHeight: 1 }}>
-                <CountUp end={s.num} suffix={s.suffix} />
-              </div>
-              <p style={{ fontSize: '0.875rem', fontWeight: 600, color: '#1d1d1f', marginTop: '1rem', letterSpacing: '-0.01em' }}>{s.label}</p>
-              <p style={{ fontSize: '0.75rem', color: '#A39670', marginTop: '0.25rem' }}>{s.sub}</p>
-            </motion.div>
-          ))}
-        </div>
       </div>
     </section>
   )
@@ -592,7 +529,6 @@ export default function Home() {
       <Hero />
       <Services3DApple />
       <VaultArchGallery />
-      <StatsSection />
       <ProcessSection />
       <TestimonialReveal />
       <ClientsSection />
